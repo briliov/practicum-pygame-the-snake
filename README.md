@@ -1,8 +1,7 @@
 # Snake Game
 
-![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python&logoColor=ffdd54)
-![pythonanywhere](https://img.shields.io/badge/pythonanywhere-black.svg?style=for-the-badge&logo=pythonanywhere&logoColor=white)
-![PyGame](https://img.shields.io/badge/pygame-black?style=for-the-badge&logo=python&)
+<!-- TECH_STACK:START layout="inline" -->
+<!-- TECH_STACK:END -->
 
 This application is a project developed as part of the Yandex Practicum curriculum. It is a classic implementation of the Snake game built with Python and the Pygame library.
 
